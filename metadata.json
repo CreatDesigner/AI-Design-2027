@@ -1,0 +1,6 @@
+{
+  "name": "Дизайнер 2027",
+  "description": "Интерактивная презентация новой модели работы продуктового дизайнера с ИИ-агентами: замеры скорости, живой воркбенч, процесс за 24 часа и план пилота.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
